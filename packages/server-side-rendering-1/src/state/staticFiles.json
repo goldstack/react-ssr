@@ -7,38 +7,38 @@
   },
   {
     "names": [
-      "goldstack-ci-test-server-side-rendering-1796653143271-posts.map"
+      "goldstack-ci-test-server-side-rendering-1796687160128-robots_txt.map"
     ],
-    "generatedName": "posts.8208467b66e3f40ee8e98da658478b3e.map.json"
+    "generatedName": "robots_txt.7a43def9376454df06d0b0ffd6b92865.map.json"
   },
   {
     "names": [
-      "goldstack-ci-test-server-side-rendering-1796653143271-posts-bundle.js"
+      "goldstack-ci-test-server-side-rendering-1796687160128-robots_txt-bundle.js"
     ],
-    "generatedName": "posts-bundle.4b58d4c4eceaa65111c772bf6357a607.js"
+    "generatedName": "robots_txt-bundle.39e7a84ce3ac7854f2f8c3cad36e3827.js"
   },
   {
     "names": [
-      "goldstack-ci-test-server-side-rendering-1796653143271-robots_txt.map"
+      "goldstack-ci-test-server-side-rendering-1796687160128-__index.map"
     ],
-    "generatedName": "robots_txt.efe5dd101a603cdc13e6694749c1372f.map.json"
+    "generatedName": "__index.9668c70791fd9db05d75503934012670.map.json"
   },
   {
     "names": [
-      "goldstack-ci-test-server-side-rendering-1796653143271-robots_txt-bundle.js"
+      "goldstack-ci-test-server-side-rendering-1796687160128-__index-bundle.js"
     ],
-    "generatedName": "robots_txt-bundle.7256b580e8459a3cb87945abf5877354.js"
+    "generatedName": "__index-bundle.859fede62c4776b3ec0aaf828920a300.js"
   },
   {
     "names": [
-      "goldstack-ci-test-server-side-rendering-1796653143271-__index.map"
+      "goldstack-ci-test-server-side-rendering-1796687160128-posts.map"
     ],
-    "generatedName": "__index.3acc0b7a3fad4295da74ee90bb0b85fc.map.json"
+    "generatedName": "posts.44cadc2f0555a29f6c2889b08db82a36.map.json"
   },
   {
     "names": [
-      "goldstack-ci-test-server-side-rendering-1796653143271-__index-bundle.js"
+      "goldstack-ci-test-server-side-rendering-1796687160128-posts-bundle.js"
     ],
-    "generatedName": "__index-bundle.ec41892afbab5472e5a8282bcb2ea002.js"
+    "generatedName": "posts-bundle.eba98ad95c69687c7dda6e530c44547e.js"
   }
 ]
