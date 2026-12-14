@@ -10,27 +10,27 @@
       "awsUser": "goldstack-dev",
       "awsRegion": "us-west-2",
       "configuration": {
-        "lambdaNamePrefix": "goldstack-ci-test-server-side-rendering-1797167960332",
-        "domain": "server-side-rendering-1797167960332.tests.dev.goldstack.party",
+        "lambdaNamePrefix": "goldstack-ci-test-server-side-rendering-1797247747534",
+        "domain": "server-side-rendering-1797247747534.tests.dev.goldstack.party",
         "hostedZoneDomain": "dev.goldstack.party",
         "cors": "",
         "lambdas": {
           "ANY /robots.txt": {
-            "function_name": "goldstack-ci-test-server-side-rendering-1797167960332-robots_txt",
+            "function_name": "goldstack-ci-test-server-side-rendering-1797247747534-robots_txt",
             "route": "ANY /robots.txt"
           },
           "ANY /": {
-            "function_name": "goldstack-ci-test-server-side-rendering-1797167960332-__index",
+            "function_name": "goldstack-ci-test-server-side-rendering-1797247747534-__index",
             "route": "ANY /"
           },
           "ANY /posts": {
-            "function_name": "goldstack-ci-test-server-side-rendering-1797167960332-posts",
+            "function_name": "goldstack-ci-test-server-side-rendering-1797247747534-posts",
             "route": "ANY /posts"
           }
         }
       },
       "tfVersion": "1.10",
-      "tfStateKey": "server-side-rendering-1-prod-8aa82662c4d8267567a3.tfstate"
+      "tfStateKey": "server-side-rendering-1-prod-53c1f71551e01b552227.tfstate"
     }
   ]
 }
