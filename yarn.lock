@@ -1468,9 +1468,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-ssr-cli@npm:0.3.143":
-  version: 0.3.143
-  resolution: "@goldstack/template-ssr-cli@npm:0.3.143"
+"@goldstack/template-ssr-cli@npm:0.3.144":
+  version: 0.3.144
+  resolution: "@goldstack/template-ssr-cli@npm:0.3.144"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1491,7 +1491,7 @@ __metadata:
     outmatch: "npm:^1.0.0"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
-  checksum: 10/606a27595f068e7304d74af67c8dd3c9b8e028e42ef36a919c04d7ceaf8506f61908d1880836566fa1c8dd216a5f9acaaa97eda087714901df100bb72199fe36
+  checksum: 10/a52bb495bd2b287ed0f0cd12da45b76b92fca9c391ebc790ea96226df09107fd50e2cc7b7d17ea0f88038510b181939c33fb2d6ad6ee76d5eca93069e4e1b42c
   languageName: node
   linkType: hard
 
@@ -9424,7 +9424,7 @@ __metadata:
   resolution: "server-side-rendering-1@workspace:packages/server-side-rendering-1"
   dependencies:
     "@goldstack/template-ssr": "npm:0.3.135"
-    "@goldstack/template-ssr-cli": "npm:0.3.143"
+    "@goldstack/template-ssr-cli": "npm:0.3.144"
     "@goldstack/utils-aws-http-api-local": "npm:0.3.109"
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@jest-mock/express": "npm:^1.4.5"

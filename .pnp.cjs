@@ -2101,13 +2101,13 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-ssr-cli", [\
-      ["npm:0.3.143", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-ssr-cli-npm-0.3.143-b519e7cebf-606a27595f.zip/node_modules/@goldstack/template-ssr-cli/",\
+      ["npm:0.3.144", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-ssr-cli-npm-0.3.144-b3afcbd1d2-a52bb495bd.zip/node_modules/@goldstack/template-ssr-cli/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
           ["@goldstack/template-ssr", "npm:0.3.135"],\
-          ["@goldstack/template-ssr-cli", "npm:0.3.143"],\
+          ["@goldstack/template-ssr-cli", "npm:0.3.144"],\
           ["@goldstack/template-ssr-server", "npm:0.3.133"],\
           ["@goldstack/template-ssr-server-compile-bundle", "npm:0.3.130"],\
           ["@goldstack/utils-aws-lambda", "npm:0.3.99"],\
@@ -11166,7 +11166,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./packages/server-side-rendering-1/",\
         "packageDependencies": [\
           ["@goldstack/template-ssr", "npm:0.3.135"],\
-          ["@goldstack/template-ssr-cli", "npm:0.3.143"],\
+          ["@goldstack/template-ssr-cli", "npm:0.3.144"],\
           ["@goldstack/utils-aws-http-api-local", "npm:0.3.109"],\
           ["@goldstack/utils-esbuild", "npm:0.5.34"],\
           ["@jest-mock/express", "npm:1.4.5"],\
