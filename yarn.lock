@@ -1468,9 +1468,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-ssr-cli@npm:0.3.144":
-  version: 0.3.144
-  resolution: "@goldstack/template-ssr-cli@npm:0.3.144"
+"@goldstack/template-ssr-cli@npm:0.3.145":
+  version: 0.3.145
+  resolution: "@goldstack/template-ssr-cli@npm:0.3.145"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1483,7 +1483,7 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
-    "@goldstack/utils-s3-deployment": "npm:0.5.89"
+    "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
     "@goldstack/utils-terraform": "npm:0.4.106"
@@ -1491,7 +1491,7 @@ __metadata:
     outmatch: "npm:^1.0.0"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
-  checksum: 10/a52bb495bd2b287ed0f0cd12da45b76b92fca9c391ebc790ea96226df09107fd50e2cc7b7d17ea0f88038510b181939c33fb2d6ad6ee76d5eca93069e4e1b42c
+  checksum: 10/2765a989391b4c79454c7db3b5b08776c3b3fcb8886d70177a4b5d4072ad863fa44119c776ae2d2e1376e8d15ef87ad1e4fb53e4229703e69004062272e1cbbc
   languageName: node
   linkType: hard
 
@@ -1692,16 +1692,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/utils-s3-deployment@npm:0.5.89":
-  version: 0.5.89
-  resolution: "@goldstack/utils-s3-deployment@npm:0.5.89"
+"@goldstack/utils-s3-deployment@npm:0.5.90":
+  version: 0.5.90
+  resolution: "@goldstack/utils-s3-deployment@npm:0.5.90"
   dependencies:
     "@goldstack/infra-aws": "npm:0.4.84"
     "@goldstack/utils-aws-cli": "npm:0.4.86"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-docker": "npm:0.4.54"
     "@goldstack/utils-sh": "npm:0.5.52"
-  checksum: 10/8635debe7bc01e82b9ac7a62123dd7998529b5d88e8b170ce26146c7820d7b54c1315663df1cb7fc4a641ffb1dcee4371af8e9a0d6ee32fe937ae5e832c40f96
+  checksum: 10/2221b45a9f0233ddce79a2194b441e4c1ed94607f76453a848c8f35bda7969e021a5c978378a7621c14915b6bc2dd065e08f097b9bf052fdab2730c2baa4f440
   languageName: node
   linkType: hard
 
@@ -9424,7 +9424,7 @@ __metadata:
   resolution: "server-side-rendering-1@workspace:packages/server-side-rendering-1"
   dependencies:
     "@goldstack/template-ssr": "npm:0.3.135"
-    "@goldstack/template-ssr-cli": "npm:0.3.144"
+    "@goldstack/template-ssr-cli": "npm:0.3.145"
     "@goldstack/utils-aws-http-api-local": "npm:0.3.109"
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@jest-mock/express": "npm:^1.4.5"
