@@ -2079,19 +2079,19 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-ssr", [\
-      ["npm:0.3.135", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-ssr-npm-0.3.135-2e6bb776a2-eda31e1c8d.zip/node_modules/@goldstack/template-ssr/",\
+      ["npm:0.3.136", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-ssr-npm-0.3.136-438ddd0a2d-6cd8d05b41.zip/node_modules/@goldstack/template-ssr/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/template-ssr", "npm:0.3.135"],\
-          ["@goldstack/template-ssr-server", "npm:0.3.133"],\
+          ["@goldstack/template-ssr", "npm:0.3.136"],\
+          ["@goldstack/template-ssr-server", "npm:0.3.134"],\
           ["@goldstack/utils-aws-lambda", "npm:0.3.99"],\
           ["@goldstack/utils-esbuild", "npm:0.5.34"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-package-config-embedded", "npm:0.5.57"],\
           ["@goldstack/utils-template", "npm:0.4.55"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
           ["@types/aws-lambda", "npm:8.10.159"],\
           ["react", "npm:19.2.8"],\
           ["react-dom", "virtual:ea1d9e7049b95ed362294c9df397aab9c8003d7203ea20a644a1562064d0f435c693872484b439325fdea8e2b85d16d249f14b9d624705186342a0eb450de825#npm:19.2.8"],\
@@ -2101,15 +2101,15 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-ssr-cli", [\
-      ["npm:0.3.146", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-ssr-cli-npm-0.3.146-0b60491023-d7c6fe16fd.zip/node_modules/@goldstack/template-ssr-cli/",\
+      ["npm:0.3.147", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-ssr-cli-npm-0.3.147-3cd2ddbfac-f035417ae7.zip/node_modules/@goldstack/template-ssr-cli/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/template-ssr", "npm:0.3.135"],\
-          ["@goldstack/template-ssr-cli", "npm:0.3.146"],\
-          ["@goldstack/template-ssr-server", "npm:0.3.133"],\
-          ["@goldstack/template-ssr-server-compile-bundle", "npm:0.3.130"],\
+          ["@goldstack/template-ssr", "npm:0.3.136"],\
+          ["@goldstack/template-ssr-cli", "npm:0.3.147"],\
+          ["@goldstack/template-ssr-server", "npm:0.3.134"],\
+          ["@goldstack/template-ssr-server-compile-bundle", "npm:0.3.131"],\
           ["@goldstack/utils-aws-cli", "npm:0.4.86"],\
           ["@goldstack/utils-aws-lambda", "npm:0.3.99"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
@@ -2120,8 +2120,8 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-s3-deployment", "npm:0.5.90"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@goldstack/utils-template", "npm:0.4.55"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"],\
           ["outmatch", "npm:1.0.0"],\
           ["source-map-support", "npm:0.5.21"],\
           ["yargs", "npm:17.7.2"]\
@@ -2130,20 +2130,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-ssr-server", [\
-      ["npm:0.3.133", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-ssr-server-npm-0.3.133-a7bbda6357-24169367a9.zip/node_modules/@goldstack/template-ssr-server/",\
+      ["npm:0.3.134", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-ssr-server-npm-0.3.134-e7aacba3b2-737c1e6762.zip/node_modules/@goldstack/template-ssr-server/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/template-ssr-server", "npm:0.3.133"],\
-          ["@goldstack/template-ssr-server-compile-bundle", "npm:0.3.130"],\
+          ["@goldstack/template-ssr-server", "npm:0.3.134"],\
+          ["@goldstack/template-ssr-server-compile-bundle", "npm:0.3.131"],\
           ["@goldstack/utils-aws-lambda", "npm:0.3.99"],\
           ["@goldstack/utils-esbuild", "npm:0.5.34"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-package-config-embedded", "npm:0.5.57"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@goldstack/utils-template", "npm:0.4.55"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
           ["@types/aws-lambda", "npm:8.10.159"],\
           ["lambda-compression", "npm:0.2.36"],\
           ["react", "npm:19.2.8"],\
@@ -2155,12 +2155,12 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-ssr-server-compile-bundle", [\
-      ["npm:0.3.130", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-ssr-server-compile-bundle-npm-0.3.130-93ad73ed55-cd53103d54.zip/node_modules/@goldstack/template-ssr-server-compile-bundle/",\
+      ["npm:0.3.131", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-ssr-server-compile-bundle-npm-0.3.131-84644c9658-23018dc29b.zip/node_modules/@goldstack/template-ssr-server-compile-bundle/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/template-ssr-server-compile-bundle", "npm:0.3.130"],\
+          ["@goldstack/template-ssr-server-compile-bundle", "npm:0.3.131"],\
           ["@goldstack/utils-aws-lambda", "npm:0.3.99"],\
           ["@goldstack/utils-esbuild", "npm:0.5.34"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
@@ -2168,7 +2168,7 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-package-config-embedded", "npm:0.5.57"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@goldstack/utils-template", "npm:0.4.55"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
           ["@types/aws-lambda", "npm:8.10.159"],\
           ["esbuild", "npm:0.25.6"],\
           ["lambda-compression", "npm:0.2.36"],\
@@ -2362,8 +2362,8 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform", [\
-      ["npm:0.4.106", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.106-c0abc6436a-4c78bd8a6a.zip/node_modules/@goldstack/utils-terraform/",\
+      ["npm:0.4.107", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.107-fc7084fc4d-9cccd4227a.zip/node_modules/@goldstack/utils-terraform/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
@@ -2372,7 +2372,7 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
           ["dotenv", "npm:17.3.1"],\
           ["json-stable-stringify", "npm:1.0.1"],\
           ["yargs", "npm:17.7.2"]\
@@ -2381,8 +2381,8 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform-aws", [\
-      ["npm:0.4.111", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.111-4591dae989-3b169879d5.zip/node_modules/@goldstack/utils-terraform-aws/",\
+      ["npm:0.4.112", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.112-2d33ee5728-09c251f2dc.zip/node_modules/@goldstack/utils-terraform-aws/",\
         "packageDependencies": [\
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
           ["@aws-sdk/client-s3", "npm:3.1175.0"],\
@@ -2393,8 +2393,8 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"]\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -11166,8 +11166,8 @@ const RAW_RUNTIME_STATE =
       ["workspace:packages/server-side-rendering-1", {\
         "packageLocation": "./packages/server-side-rendering-1/",\
         "packageDependencies": [\
-          ["@goldstack/template-ssr", "npm:0.3.135"],\
-          ["@goldstack/template-ssr-cli", "npm:0.3.146"],\
+          ["@goldstack/template-ssr", "npm:0.3.136"],\
+          ["@goldstack/template-ssr-cli", "npm:0.3.147"],\
           ["@goldstack/utils-aws-http-api-local", "npm:0.3.109"],\
           ["@goldstack/utils-esbuild", "npm:0.5.34"],\
           ["@jest-mock/express", "npm:1.4.5"],\

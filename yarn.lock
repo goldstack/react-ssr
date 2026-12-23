@@ -1468,15 +1468,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-ssr-cli@npm:0.3.146":
-  version: 0.3.146
-  resolution: "@goldstack/template-ssr-cli@npm:0.3.146"
+"@goldstack/template-ssr-cli@npm:0.3.147":
+  version: 0.3.147
+  resolution: "@goldstack/template-ssr-cli@npm:0.3.147"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-ssr": "npm:0.3.135"
-    "@goldstack/template-ssr-server": "npm:0.3.133"
-    "@goldstack/template-ssr-server-compile-bundle": "npm:0.3.130"
+    "@goldstack/template-ssr": "npm:0.3.136"
+    "@goldstack/template-ssr-server": "npm:0.3.134"
+    "@goldstack/template-ssr-server-compile-bundle": "npm:0.3.131"
     "@goldstack/utils-aws-cli": "npm:0.4.86"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-cli": "npm:0.3.41"
@@ -1487,18 +1487,18 @@ __metadata:
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     outmatch: "npm:^1.0.0"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
-  checksum: 10/d7c6fe16fd01177fb0df41c3d42ff306cebc89276ef3c08129c47842fb91559ec8a585f453b4f6e8fc761be266b34102e81f059af372c17e58ae2774a9d10716
+  checksum: 10/f035417ae7b518045d2913ac69c5d71c99538f02796d1d73982eeb1ec897a47a01acd095e028def3aa13a94406085a9e9556f3a2de2e92b1222e5afebe46f344
   languageName: node
   linkType: hard
 
-"@goldstack/template-ssr-server-compile-bundle@npm:0.3.130":
-  version: 0.3.130
-  resolution: "@goldstack/template-ssr-server-compile-bundle@npm:0.3.130"
+"@goldstack/template-ssr-server-compile-bundle@npm:0.3.131":
+  version: 0.3.131
+  resolution: "@goldstack/template-ssr-server-compile-bundle@npm:0.3.131"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1509,7 +1509,7 @@ __metadata:
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@types/aws-lambda": "npm:^8.10.159"
     esbuild: "npm:^0.25.6"
     lambda-compression: "npm:0.2.36"
@@ -1517,52 +1517,52 @@ __metadata:
     react-dom: "npm:^19.2.8"
     source-map-support: "npm:^0.5.21"
     static-file-mapper-build: "npm:0.3.55"
-  checksum: 10/cd53103d547cf27e015637d97ecfed48523ab0bc24bf3fae974ad010354209cbe451edd163b099a818675c50227980a336706c735070fa466cdfcaf3fef067b4
+  checksum: 10/23018dc29b5aab63a99658b1dc828e2ed74be9151dce4d5d5a645e4389d43967ae2c249df360c602ff4f50791451858a68fccff8faf972c7e514fdd354732e64
   languageName: node
   linkType: hard
 
-"@goldstack/template-ssr-server@npm:0.3.133":
-  version: 0.3.133
-  resolution: "@goldstack/template-ssr-server@npm:0.3.133"
+"@goldstack/template-ssr-server@npm:0.3.134":
+  version: 0.3.134
+  resolution: "@goldstack/template-ssr-server@npm:0.3.134"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-ssr-server-compile-bundle": "npm:0.3.130"
+    "@goldstack/template-ssr-server-compile-bundle": "npm:0.3.131"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@types/aws-lambda": "npm:^8.10.159"
     lambda-compression: "npm:0.2.36"
     react: "npm:^19.2.8"
     react-dom: "npm:^19.2.8"
     source-map-support: "npm:^0.5.21"
     static-file-mapper: "npm:0.3.36"
-  checksum: 10/24169367a9cc1c217bc5c5784c723b92a8cf1c6307f6e793c3c24446827d45a142d16d5dee0331e252f60390df8c3cb2428cc5da75691c75c9d04c5c204e2fa9
+  checksum: 10/737c1e676239479d74365f21887dee2393573b0c7d60d1f068b4a24c25cace3efdf458dea2ba1adb9f9dbcfa84356dbd70155641de2261a3d246dd1019a2517f
   languageName: node
   linkType: hard
 
-"@goldstack/template-ssr@npm:0.3.135":
-  version: 0.3.135
-  resolution: "@goldstack/template-ssr@npm:0.3.135"
+"@goldstack/template-ssr@npm:0.3.136":
+  version: 0.3.136
+  resolution: "@goldstack/template-ssr@npm:0.3.136"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-ssr-server": "npm:0.3.133"
+    "@goldstack/template-ssr-server": "npm:0.3.134"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
+    "@goldstack/utils-terraform": "npm:0.4.107"
     "@types/aws-lambda": "npm:^8.10.159"
     react: "npm:^19.2.8"
     react-dom: "npm:^19.2.8"
     source-map-support: "npm:^0.5.21"
-  checksum: 10/eda31e1c8dabf3135d939d4d99d5d1ac4df11d33d04764ea7ef50aef25ebc8c757512354df7a869cc28456b493158aea812707d81eebff516a2bcea1b2340b5e
+  checksum: 10/6cd8d05b41a64f5eecc0d434dcc507731d41258ac301f4cf80f822abf16920f17079b8bb253455a567c838bd9e07092153fc2f37841bd524eec7e5a03a621e37
   languageName: node
   linkType: hard
 
@@ -1732,9 +1732,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform-aws@npm:0.4.111":
-  version: 0.4.111
-  resolution: "@goldstack/utils-terraform-aws@npm:0.4.111"
+"@goldstack/utils-terraform-aws@npm:0.4.112":
+  version: 0.4.112
+  resolution: "@goldstack/utils-terraform-aws@npm:0.4.112"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/client-s3": "npm:^3.1175.0"
@@ -1745,14 +1745,14 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-  checksum: 10/3b169879d585e021670453a0a0c180449f3a56ca8f99ef6ad9fa9362bd19c8a8fe24585671944c2a7cb82fe18927458aed093277bbd2a208ef0396aa38d8c370
+    "@goldstack/utils-terraform": "npm:0.4.107"
+  checksum: 10/09c251f2dc74b9a5b962d4adff3c48910f6463e9a0a9255528cd4a459ef76591c0e88cdedb6538dd109573a48c57c7ddc381ccc2109ed79cb61ae660a19d6dc2
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform@npm:0.4.106":
-  version: 0.4.106
-  resolution: "@goldstack/utils-terraform@npm:0.4.106"
+"@goldstack/utils-terraform@npm:0.4.107":
+  version: 0.4.107
+  resolution: "@goldstack/utils-terraform@npm:0.4.107"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1764,7 +1764,7 @@ __metadata:
     dotenv: "npm:^17.3.1"
     json-stable-stringify: "npm:^1.0.1"
     yargs: "npm:^17"
-  checksum: 10/4c78bd8a6a3d3250cff7c64f3b56b9d209387818226cd971eef98157f08a8930976a0b92f87440396eacc40b62e7d9bca58f5e4d6ba8fc7a0d637b6b073ee6b9
+  checksum: 10/9cccd4227a2956156e1a43a055aa3b2fe11b8d5c4b8d9ea1e03db7c0e00cf9d006574cdb16775d03274b5bde963b160382e65c26cc6ae24d4733aec4ee0460c8
   languageName: node
   linkType: hard
 
@@ -9424,8 +9424,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "server-side-rendering-1@workspace:packages/server-side-rendering-1"
   dependencies:
-    "@goldstack/template-ssr": "npm:0.3.135"
-    "@goldstack/template-ssr-cli": "npm:0.3.146"
+    "@goldstack/template-ssr": "npm:0.3.136"
+    "@goldstack/template-ssr-cli": "npm:0.3.147"
     "@goldstack/utils-aws-http-api-local": "npm:0.3.109"
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@jest-mock/express": "npm:^1.4.5"
